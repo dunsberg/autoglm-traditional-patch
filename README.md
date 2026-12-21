@@ -95,4 +95,7 @@ AutoGLM **每次自动更新后补丁会被覆盖**，听写变回简体时重�
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)
+
+
+**License notice:** This project uses [MITNC-1.0](LICENSE), which excludes Anthropic as specified in the license. Third-party components retain their own licenses. Earlier releases under MIT retain their existing license terms.

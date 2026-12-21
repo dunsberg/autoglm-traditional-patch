@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Patch the domestic build of AutoGLM (智谱AI输入法) so voice dictation output is Traditional Chinese (Taiwan standard), via phrase-level OpenCC conversion on the client side.",
   "private": true,
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": ">=18"
   },
