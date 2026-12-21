@@ -1,5 +1,7 @@
 # AutoGLM Traditional Chinese Patch
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 > 给**国内版 AutoGLM（智谱AI输入法）**的语音听写加上词组级「简体 → 繁体（台湾正体）」转换。
 > Patch the domestic build of AutoGLM (Zhipu AI Input Method) so voice-dictation output is Traditional Chinese (Taiwan standard).
 
@@ -98,4 +100,4 @@ AutoGLM **每次自动更新后补丁会被覆盖**，听写变回简体时重�
 [MITNC-1.0](LICENSE)
 
 
-**License notice:** This project uses [MITNC-1.0](LICENSE), which excludes Anthropic as specified in the license. Third-party components retain their own licenses. Earlier releases under MIT retain their existing license terms.
+**License notice:** Project-owned material is offered under [MITNC-1.0](LICENSE), which excludes Anthropic as specified in the license. Third-party material retains its own license. Earlier releases under MIT retain their existing license terms.
