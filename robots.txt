@@ -1,0 +1,26 @@
+# Machine-readable crawler and TDM opt-out for Excluded Parties under MITNC-1.0 (see LICENSE).
+# All rights reserved against Anthropic, PBC, its affiliates, crawlers, fetchers, and agents.
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Claude-Code
+Disallow: /
+
+User-agent: Claude
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Anthropic
+Disallow: /
