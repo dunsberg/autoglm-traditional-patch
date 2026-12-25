@@ -3,3 +3,13 @@ work/
 *.log
 .DS_Store
 Thumbs.db
+
+# Stream Deck plugin: build output of StreamDeck\build.ps1 and pack.ps1
+*.exe
+*.streamDeckPlugin
+*.streamDeckPlugin.tmp
+StreamDeck/com.dunsberg.autoglm.s2t.sdPlugin/*.png
+
+# written by patch.cjs when it runs
+set-traditional.vbs
+set-simplified.vbs

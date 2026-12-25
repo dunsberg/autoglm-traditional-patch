@@ -1,0 +1,47 @@
+{
+  "Name": "AutoGLM 小工具",
+  "Version": "1.2.0",
+  "Author": "dunsberg",
+  "Description": "切換智譜AI輸入法的語音輸出（繁體／簡體），按鍵會顯示目前的模式；並可一鍵清除 DNS 快取。",
+  "Icon": "icon",
+  "CodePathWin": "AutoGLM-S2T.exe",
+  "Category": "AutoGLM",
+  "CategoryIcon": "icon",
+  "Actions": [
+    {
+      "Name": "繁體",
+      "UUID": "com.dunsberg.autoglm.s2t.traditional",
+      "Icon": "traditional-on",
+      "Tooltip": "語音輸出：繁體",
+      "SupportedInMultiActions": false,
+      "States": [
+        { "Image": "traditional-off" }
+      ]
+    },
+    {
+      "Name": "簡體",
+      "UUID": "com.dunsberg.autoglm.s2t.simplified",
+      "Icon": "simplified-on",
+      "Tooltip": "語音輸出：簡體",
+      "SupportedInMultiActions": false,
+      "States": [
+        { "Image": "simplified-off" }
+      ]
+    },
+    {
+      "Name": "清除 DNS",
+      "UUID": "com.dunsberg.autoglm.s2t.flushdns",
+      "Icon": "flush-dns",
+      "Tooltip": "清除 DNS 快取（第一次使用需要一次系統管理員確認）",
+      "SupportedInMultiActions": false,
+      "States": [
+        { "Image": "flush-dns" }
+      ]
+    }
+  ],
+  "OS": [
+    { "Platform": "windows", "MinimumVersion": "10" }
+  ],
+  "SDKVersion": 2,
+  "Software": { "MinimumVersion": "4.1" }
+}
