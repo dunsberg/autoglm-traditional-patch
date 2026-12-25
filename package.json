@@ -1,6 +1,6 @@
 {
   "name": "autoglm-traditional-patch",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Patch the domestic build of AutoGLM (智谱AI输入法) so voice dictation output is Traditional Chinese (Taiwan standard), via phrase-level OpenCC conversion on the client side.",
   "private": true,
   "license": "SEE LICENSE IN LICENSE",
@@ -9,8 +9,7 @@
   },
   "scripts": {
     "patch": "node patch.cjs",
-    "check": "node patch.cjs --check",
-    "rollback": "node patch.cjs --rollback"
+    "check": "node patch.cjs --check"
   },
   "dependencies": {
     "@electron/asar": "^4.3.1",
